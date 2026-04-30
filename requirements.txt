@@ -1,0 +1,9 @@
+# 🏏 Cricket Team Selector - Requirements
+
+# This project uses only Python standard libraries.
+
+# No external packages are required to run this project.
+
+# Minimum Python version
+
+python>=3.8
